@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "bongoponji": { "type": "http", "url": "https://bongoponji.com/mcp" }
+  }
+}
