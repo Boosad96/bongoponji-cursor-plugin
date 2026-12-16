@@ -1,0 +1,13 @@
+{
+  "name": "bongoponji",
+  "displayName": "Bongoponji — বাংলা পঞ্জিকা",
+  "version": "1.0.0",
+  "description": "Verified Bengali panjika in your editor: Kolkata tithi, sunrise/sunset, festival dates and Bangladesh civil Bengali dates. বাংলা পঞ্জিকা, তিথি, সূর্যোদয়, উৎসবের তারিখ। Read-only, no account needed.",
+  "author": { "name": "Abhishek Debsharma", "email": "hello@bongoponji.com", "url": "https://bongoponji.com" },
+  "homepage": "https://bongoponji.com/mcp-server/",
+  "repository": "https://github.com/Boosad96/bongoponji",
+  "license": "MIT",
+  "keywords": ["bengali", "panjika", "bangla calendar", "tithi", "বাংলা পঞ্জিকা", "তিথি", "festival", "sunrise", "kolkata", "bangladesh"],
+  "category": "Productivity",
+  "mcpServers": "./mcp.json"
+}

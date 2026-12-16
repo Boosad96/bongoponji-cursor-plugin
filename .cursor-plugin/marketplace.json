@@ -1,0 +1,7 @@
+{
+  "name": "bongoponji",
+  "owner": { "name": "Abhishek Debsharma", "email": "hello@bongoponji.com" },
+  "plugins": [
+    { "name": "bongoponji", "source": ".", "description": "Verified Bengali panjika: tithi, sunrise/sunset, festival dates, Bangladesh civil Bengali dates.", "category": "Productivity", "tags": ["bengali", "calendar", "panjika", "tithi"] }
+  ]
+}
