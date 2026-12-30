@@ -8,4 +8,4 @@ Ask in Bengali, romanised Bengali or English: "আজকের তিথি আ�
 
 Website: https://bongoponji.com · MCP docs: https://bongoponji.com/mcp-server/ · Privacy: https://bongoponji.com/privacy/ · Support: https://bongoponji.com/contact/
 
-> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb — Landing: https://mcp-launch-kit.pages.dev/
+> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb — Landing: https://kit.loopkit.site/
